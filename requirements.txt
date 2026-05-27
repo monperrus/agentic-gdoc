@@ -1,0 +1,4 @@
+google-api-python-client>=2.170.0
+google-auth>=2.40.0
+google-auth-oauthlib>=1.2.0
+protobuf>=5.26.1,<6.0.0

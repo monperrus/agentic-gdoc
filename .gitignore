@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local Google OAuth material. Do not commit.
+credentials.json
+token.json
+google-credentials*.json
+client_secret*.json
